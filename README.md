@@ -145,9 +145,11 @@ Follow prompts and add the same env vars in the Vercel dashboard.
 
 ## Live demo
 
-After deploying, add your Vercel URL here:
+**Production URL:** [https://restaurant-reservation-system-guide.vercel.app](https://restaurant-reservation-system-guide.vercel.app)
 
-**Production URL:** `https://your-app.vercel.app`
+**GitHub:** [https://github.com/kumarswamy5311-ctrl/Restaurant-Reservation-System-Guide](https://github.com/kumarswamy5311-ctrl/Restaurant-Reservation-System-Guide)
+
+> Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in the [Vercel project settings](https://vercel.com/aiml-team/restaurant-reservation-system-guide/settings/environment-variables), then redeploy for bookings to work.
 
 ## License
 

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Navigate, useLocation, useNavigate } from 'react-router-dom'
 import Alert from '../../components/Alert'
 import { useAuth } from '../../context/AuthContext'
+import { isSupabaseConfigured } from '../../lib/supabase'
 
 export default function AdminLogin() {
   const { user, signIn } = useAuth()
@@ -39,6 +40,15 @@ export default function AdminLogin() {
         <p className="mt-2 text-sm text-stone-600">
           Sign in with your Supabase admin account to manage reservations.
         </p>
+
+        {!isSupabaseConfigured && (
+          <div className="mt-4">
+            <Alert type="warning">
+              Admin login requires Supabase. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY in
+              Vercel, run schema.sql, and create an admin user in Supabase Auth.
+            </Alert>
+          </div>
+        )}
 
         <form onSubmit={handleSubmit} className="mt-6 space-y-4">
           {error && <Alert>{error}</Alert>}

@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --color-brand-50: #fdf8f3;
+  --color-brand-100: #f5ebe0;
+  --color-brand-200: #e8d5c4;
+  --color-brand-500: #b8860b;
+  --color-brand-600: #9a7209;
+  --color-brand-700: #7c5c07;
+  --color-brand-800: #5c4405;
+  --color-brand-900: #3d2e04;
+}
+
+body {
+  @apply bg-brand-50 text-stone-800 antialiased;
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
